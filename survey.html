@@ -6,36 +6,24 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>ACI - CUSTOMER SURVEY ON DIGITALISATION</title>
 	<link rel="icon" type="image/x-icon" href="images/favicon.ico">
-    <script src="https://polyfill.io/v3/polyfill.min.js?features=default"></script>
     <link
       rel="stylesheet"
       href="https://survalyzereu.blob.core.windows.net/public/assets/font-awesome.css"
     />
-    <link
-      rel="stylesheet"
-      type="text/css"
-      href="https://survalyzereu.blob.core.windows.net/public/assets/dx.common.css"
-    />
-    <link
-      rel="stylesheet"
-      type="text/css"
-      href="https://survalyzereu.blob.core.windows.net/public/assets/dx.light.css"
-    />
-    <link
-      href="https://survalyzer.survalyzer.eu/assets/themes/default/rt-theme.min.css"
-      rel="stylesheet"
-      type="text/css"
-    />
+    <link rel="stylesheet" type="text/css" href="https://files.survalyzer.eu/public/dependency/fontawesome-free/v5/css/all.min.css" />
+    <link rel="stylesheet" type="text/css" href="https://files.survalyzer.eu/public/dependency/devextreme/latest/css/dx.light.css" />
+    <link rel="stylesheet" type="text/css" href="https://files.survalyzer.eu/public/dependency/styleguide/latest/assets/default/rt-theme.min.css" />
   </head>
 
   <body>
     <survalyzer-survey
-      surveyhash="slbvtpscda"
+      surveyhash="exqdfkgznf"
       tenant="silverlining"
     ></survalyzer-survey>
 
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
-    <script src="https://survalyzer.survalyzer.eu/assets/survalyzer-survey.js"></script>
+    <script src="https://files.survalyzer.eu/public/dependency/jquery/latest/jquery.min.js"></script>
+    <script src="https://files.survalyzer.eu/public/dependency/bootstrap/v4/js/bootstrap.bundle.min.js"></script>
+    <script src="https://files.survalyzer.eu/public/dependency/embedded/release/survalyzer-survey-v2.js"></script>
 
 
     <link rel="stylesheet" href="https://code.jquery.com/ui/1.13.2/themes/smoothness/jquery-ui.css">
@@ -48,7 +36,7 @@
             //console.log("Current Page Index: ", api.fn.getCurrentPageIndex() );
             //if (api.fn.getCurrentPageIndex() === 0) 
             { 
-              api.fn.answers({pre_selected_airport: 3}); //Vienna
+              // api.fn.answers({Airport_Code: 3}); //Vienna
               //api.fn.answers({Aiport: 3}); //Vienna
             }
           }    
